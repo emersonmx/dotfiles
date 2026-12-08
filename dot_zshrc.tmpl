@@ -26,11 +26,7 @@ then
     source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
-{{ if eq .chezmoi.osRelease.id "ubuntu" -}}
 source $HOME/.config/zsh/powerlevel10k/powerlevel10k.zsh-theme
-{{- else -}}
-source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
-{{- end }}
 
 # vi-mode
 function zvm_config() {

@@ -47,11 +47,11 @@ mkdir -p $HOME/.config/zsh
 
 # Ubuntu
 git clone https://github.com/jeffreytse/zsh-vi-mode.git $HOME/.config/zsh/zsh-vi-mode
-git clone https://github.com/romkatv/powerlevel10k.git $HOME/.config/zsh/powerlevel10k
 git clone https://github.com/zsh-users/zsh-autosuggestions.git $HOME/.config/zsh/zsh-autosuggestions
 git clone https://github.com/ohmyzsh/ohmyzsh.git $HOME/.config/zsh/ohmyzsh
 
 # Ubuntu and Arch
+git clone https://github.com/romkatv/powerlevel10k.git $HOME/.config/zsh/powerlevel10k
 git clone https://github.com/emersonmx/zsh-plugins.git $HOME/.config/zsh/zsh-plugins
 ```
 
@@ -242,7 +242,6 @@ yay -S \
     zsh \
     zsh-autosuggestions \
     zsh-completions \
-    zsh-theme-powerlevel10k \
     zsh-vi-mode \
     && :
 
