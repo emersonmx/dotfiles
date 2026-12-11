@@ -19,7 +19,7 @@ local function is_composable(bufnr, lnum)
 end
 
 local function filter(diagnostics, uri)
-    local bufnr = vim.uri_to_bufnr(uri)
+    local bufnr = vim.uri.to_buf(uri)
     if not vim.api.nvim_buf_is_loaded(bufnr) then
         return diagnostics
     end
