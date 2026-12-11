@@ -7,7 +7,9 @@ return {
         "b0o/SchemaStore.nvim",
     },
     config = function()
-        require("mason").setup()
+        require("mason").setup({
+            PATH = "append",
+        })
         require("mason-lspconfig").setup()
 
         local tools = {
