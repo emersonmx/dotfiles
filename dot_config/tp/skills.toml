@@ -2,10 +2,19 @@ name = "skills"
 directory = "~/code/skills"
 
 [[windows]]
-name = "shell"
+name = "editor"
 
 [[windows.panes]]
 focus = true
+command = "nvim"
+
+[[windows.panes]]
+
+[[windows]]
+name = "claude"
+
+[[windows.panes]]
+command = "ai-memory run --fresh claude"
 
 [[windows]]
 name = "git"
