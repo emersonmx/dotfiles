@@ -50,3 +50,12 @@ set("n", "<C-u>", "<C-u>zz")
 set("n", "n", "nzzzv")
 set("n", "N", "Nzzzv")
 set("c", "qq", "qa!")
+
+for _, lhs in ipairs({
+    "<MiddleMouse>",
+    "<2-MiddleMouse>",
+    "<3-MiddleMouse>",
+    "<4-MiddleMouse>",
+}) do
+    vim.keymap.set({ "n", "v", "i" }, lhs, "<Nop>")
+end
