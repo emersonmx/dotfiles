@@ -49,6 +49,9 @@ set -g pane-border-style fg=$secondary_color
 unbind C-b
 set -g prefix C-a
 
+# Disable clipboard paste on mouse middle click
+unbind -n MouseDown2Pane
+
 # Enter copy mode
 bind-key -n M-c copy-mode
 
